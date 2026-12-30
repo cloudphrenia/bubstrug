@@ -2,8 +2,6 @@
 
 The first of the two .swf recomps I wanted to try with Gemini. This is the 2000s favorite **Bubble Struggle** Shockwave Flash game completely rewritten in Rust as a universal Mac app. 
 
----
-
 ## Features
 
 - **Bring-Your-Own-SWF (Nothing else is needed!):** On first launch, drag your `bubble_struggle.swf` onto the app window or click **Choose `bubble_struggle.swf`…** to pick it from Finder. 
@@ -16,7 +14,15 @@ The first of the two .swf recomps I wanted to try with Gemini. This is the 2000s
   - 2× Retina resolution with Metal GPU presentation
   - Native CoreAudio mixing
 
----
+
+## Screenshots
+
+<img width="1092" height="774" alt="Screenshot 2026-12-29 at 9 52 43 PM" src="https://github.com/user-attachments/assets/dc05f985-820a-4d6d-9a7d-11dc0e2d5316" />
+<img width="1092" height="774" alt="Screenshot 2026-12-29 at 9 56 07 PM" src="https://github.com/user-attachments/assets/1ce40cdb-39df-4032-a315-c66a9d6f04c4" />
+<img width="1092" height="774" alt="Screenshot 2026-12-29 at 9 56 14 PM" src="https://github.com/user-attachments/assets/fe9eb3cc-5b67-4723-a236-0c624b3b96cc" />
+
+
+
 
 ## Installation (Using the Prebuilt macOS DMG)
 
@@ -25,7 +31,6 @@ The first of the two .swf recomps I wanted to try with Gemini. This is the 2000s
    - Open **System Settings → Privacy & Security** and click **Open Anyway**
 3. Launch **Bubble Struggle.app** and drop your own copy of `bubble_struggle.swf` onto the window (or click **Choose `<your_bubble-struggle_gamefile>.swf`…**).
 
----
 
 ## Controls
 
@@ -38,8 +43,6 @@ The first of the two .swf recomps I wanted to try with Gemini. This is the 2000s
 | Toggle Full-Screen (Game Mode) | `⌃⌘F` or `F11` | — |
 
 Both players can rebind keys or switch to **Mouse** control inside the in-game **Controls** menu.
-
----
 
 ## License
 

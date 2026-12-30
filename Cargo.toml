@@ -1,0 +1,28 @@
+[package]
+name = "bubble-struggle"
+version = "1.0.0"
+edition = "2021"
+license = "GPL-3.0-only"
+description = "Native macOS Universal Rust rewrite of Bubble Struggle (from bubble_struggle.swf)"
+
+[dependencies]
+winit = "=0.30.13"
+wgpu = { version = "=24.0.5", default-features = false, features = ["metal", "wgsl"] }
+pollster = "=0.4.0"
+tiny-skia = { version = "=0.11.4", default-features = false, features = ["std", "simd"] }
+cpal = "=0.15.3"
+hound = "=3.5.1"
+flate2 = "=1.1.11"
+fastrand = "=2.5.0"
+ab_glyph = "=0.2.33"
+serde = { version = "=1.0.230", features = ["derive"] }
+serde_json = "=1.0.157"
+objc2 = "=0.5.3"
+objc2-foundation = { version = "=0.2.2", features = ["NSString"] }
+objc2-app-kit = { version = "=0.2.2", features = ["NSApplication", "NSImage", "NSResponder"] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true

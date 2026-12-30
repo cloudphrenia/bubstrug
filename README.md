@@ -1,6 +1,6 @@
 # Bubble Struggle — Native macOS Universal Engine (Rust + Metal)
 
-The first of the two .swf recomps I wanted to try. This is the 2000s favorite **Bubble Struggle** Shockwave Flash game completely rewritten in Rust as a universal Mac app. 
+The first of the two .swf recomps I wanted to try with Gemini. This is the 2000s favorite **Bubble Struggle** Shockwave Flash game completely rewritten in Rust as a universal Mac app. 
 
 ---
 
